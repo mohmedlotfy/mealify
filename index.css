@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Amatic SC", serif;
+}
+
+.clr {
+  clear: both;
+}
+
+/* Header */
+header {
+  background-color: white;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 100px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+  font-size: 30px;
+  font-family: system-ui;
+}
+
+.logo::after {
+  content: ".";
+  color: red;
+}
+
+nav.navigation a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: system-ui;
+  padding: 10px 15px;
+  position: relative;
+  transition: color 0.3s ease-in-out;
+}
+
+nav.navigation a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #bd3c3c; /* اللون الأحمر */
+  transition: width 0.8s ease-in-out;
+}
+
+nav.navigation a:hover {
+  color: #bd3c3c; /* النص يتحول للأحمر */
+}
+
+nav.navigation a:hover::after {
+  width: 100%;
+}
+
+
+/* Home Section */
+.home {
+  background-color: #eeeeee;
+  padding: 120px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h1,
+.home-content h2 {
+  font-size: 60px;
+  font-weight: 700;
+  font-family: "Amatic SC", serif;
+  line-height: 1.2;
+}
+
+.home-content p {
+  font-size: 18px;
+  font-family: system-ui;
+  color: gray;
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.b1 .main-btn {
+  color: white;
+  background-color: red;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 15px;
+  transition: 0.7s ease;
+  font-family: system-ui;
+}
+
+.b1 .main-btn:hover {
+  background-color: brown;
+}
+
+.icon-Video {
+  display: inline-block;
+  font-family: system-ui;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.icon-Video i {
+  color: black;
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+.img-home img {
+  max-width: 400px;
+  filter: drop-shadow(0 0 10px #444);
+  transition: transform 1s ease-in-out;
+}
+
+.img-home img:hover {
+  transform: rotate(10deg) scale(1.05);
+}
+
+/* Gallery Section */
+.gallery {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.title1 {
+  font-family: system-ui;
+  color: gray;
+  font-size: 15px;
+}
+
+.title2 {
+  color: black;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.title2::after {
+  content: " Our Gallery";
+  color: red;
+}
+
+.container {
+  max-width: 85%;
+  margin: auto;
+}
+
+.img-container {
+  columns: 3 250px;
+  gap: 20px;
+}
+
+.img-container .item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.img-container img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.item .layer {
+  background-color: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(100%);
+  transition: transform 0.6s ease-in-out;
+}
+
+.item:hover .layer {
+  transform: translateY(0);
+}
+
+.h-item {
+  font-family: system-ui;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.p-item {
+  font-family: system-ui;
+  font-size: 14px;
+  text-align: center;
+  padding: 0 10px;
+}
+
+/* Chefs Section */
+.menu {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.menu h1 {
+  color: black;
+  font-size: 35px;
+  margin-bottom: 40px;
+  font-family: "Amatic SC", serif;
+}
+
+span {
+  color: #bd3c3c;
+}
+
+.menu .content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.menu .item {
+  background: white;
+  border-radius: 10px;
+  width: 300px;
+  padding-bottom: 20px;
+  box-shadow: 3px 3px 15px rgba(0,0,0,0.1);
+  transition: transform .3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu .item:hover {
+  transform: scale(1.05);
+}
+
+.menu .item img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+.menu .item h2 {
+  padding: 10px;
+  font-size: 22px;
+  font-family: system-ui;
+}
+
+.menu .item p {
+  padding: 5px 15px;
+  color: #555;
+  font-size: 14px;
+  font-family: system-ui;
+}
+
+.icon1 {
+  color: #666;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+.layer-content {
+  background: rgba(240, 236, 236, 0.9);
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 8px;
+  transform: translateX(200%);
+  transition: transform 0.5s ease;
+}
+
+.menu .item:hover .layer-content {
+  transform: translateX(0);
+}
+
+/* Contact Section */
+.contact {
+  background: #eee;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-family: "Amatic SC", serif;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: system-ui;
+  font-size: 15px;
+  outline: none;
+}
+
+.contact textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact button {
+  padding: 12px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact button:hover {
+  background: brown;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-content {
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .img-home img {
+    max-width: 80%;
+  }
+
+  .menu .content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
